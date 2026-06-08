@@ -1,0 +1,288 @@
+@Metadata.layer: #CORE
+annotate entity ZC_SALES_REG_ITEM with
+{
+  @UI.lineItem: [{ position: 10 }]
+  @UI.selectionField: [{ position: 10 }]
+  @Consumption.valueHelpDefinition: [
+  {
+   entity: {
+     name: 'I_BillingDocument',
+     element: 'BillingDocument'
+   }
+  }
+  ]
+  BillingDocument;
+
+  @UI.lineItem: [{ position: 20 }]
+  BillingDocumentItem;
+
+  @UI.lineItem: [{ position: 30 }]
+  Reference;
+
+  @UI.lineItem: [{ position: 40 }]
+  ItemDescription;
+
+  @UI.lineItem: [{ position: 50 }]
+  Assignment;
+
+  @UI.lineItem: [{ position: 60 }]
+  @UI.selectionField: [{ position: 20 }]
+  BillingDate;
+
+  @UI.lineItem: [{ position: 70 }]
+  @UI.selectionField: [{ position: 30 }]
+  @Consumption.valueHelpDefinition: [
+  {
+   entity: {
+     name: 'I_SalesOrganization',
+     element: 'SalesOrganization'
+   }
+  }
+  ]
+  SalesOrganization;
+
+  @UI.lineItem: [{ position: 80 }]
+  @UI.selectionField: [{ position: 40 }]
+  @Consumption.valueHelpDefinition: [
+  {
+  entity: {
+   name: 'I_DistributionChannel',
+   element: 'DistributionChannel'
+  }
+  }
+  ]
+  DistributionChannel;
+
+  @UI.lineItem: [{ position: 90 }]
+  @UI.selectionField: [{ position: 50 }]
+  @Consumption.valueHelpDefinition: [
+  {
+  entity: {
+  name: 'I_Division',
+  element: 'Division'
+  }
+  }
+  ]
+  Division;
+
+  @UI.lineItem: [{ position: 100 }]
+  @UI.selectionField: [{ position: 60 }]
+  @Consumption.valueHelpDefinition: [
+  {
+  entity: {
+  name: 'I_BillingDocumentType',
+  element: 'BillingDocumentType'
+  }
+  }
+  ]
+  BillingType;
+
+  @UI.lineItem: [{ position: 110 }]
+  @UI.selectionField: [{ position: 70 }]
+  @Consumption.valueHelpDefinition: [
+  {
+  entity: {
+  name: 'I_Customer',
+  element: 'Customer'
+  }
+  }
+  ]
+  SoldToParty;
+
+  @UI.lineItem: [{ position: 120 }]
+  CustomerName;
+
+  @UI.lineItem: [{ position: 130 }]
+  @UI.selectionField: [{ position: 110 }]
+  @EndUserText.label: 'Customer Group'
+  @Consumption.valueHelpDefinition: [
+  {
+  entity: {
+  name: 'I_CustomerGroupText',
+  element: 'CustomerGroupName'
+  }
+  }
+  ]
+  CustomerGroup;
+
+  @UI.lineItem: [{ position: 140 }]
+  @UI.selectionField: [{ position: 70 }]
+  //  @Consumption.valueHelpDefinition: [
+  //  {
+  //  entity: {
+  //  name: 'I_Customer',
+  //  element: 'Region'
+  //  }
+  //  }
+  //  ]
+  RegionOrder;
+
+  @UI.lineItem: [{ position: 150 }]
+  DestCtryReOrd;
+
+  @UI.lineItem: [{ position: 151 }]
+  @EndUserText.label: 'Ship To Name'
+  Shiptoname;
+
+  @UI.lineItem: [{ position: 152 }]
+  @EndUserText.label: 'Ship To Address'
+  Shiptoaddress;
+
+  @UI.lineItem: [{ position: 153 }]
+  @EndUserText.label: 'Ship To GST'
+  ShipToGST;
+
+  @UI.lineItem: [{ position: 154 }]
+  @EndUserText.label: 'Ship To State'
+  ShipToState;
+
+  @UI.lineItem: [{ position: 155 }]
+  @EndUserText.label: 'Parivar Enq. No'
+  ParivarNumber;
+
+  @UI.lineItem: [{ position: 156 }]
+  @EndUserText.label: 'Remarks'
+  Remarks;
+
+  @UI.lineItem: [{ position: 160 }]
+  @EndUserText.label: 'Sold-to Party GST'
+  TaxNumber;
+
+//  @UI.lineItem: [{ position: 170 }]
+//  DocumentNumber;
+
+  @UI.lineItem: [{ position: 180 }]
+  CompanyCode;
+
+  @UI.lineItem: [{ position: 190 }]
+  @UI.selectionField: [{ position: 80 }]
+  @Consumption.valueHelpDefinition: [
+  {
+  entity: {
+  name: 'I_FiscalYear',
+  element: 'FiscalYear'
+  }
+  }
+  ]
+  FiscalYear;
+
+  @UI.lineItem: [{ position: 200 }]
+  @UI.selectionField: [{ position: 90 }]
+  @Consumption.valueHelpDefinition: [
+  {
+  entity: {
+  name: 'I_Plant',
+  element: 'Plant'
+  }
+  }
+  ]
+  Plant;
+
+  @UI.lineItem: [{ position: 210 }]
+  StorageLocation;
+
+  @UI.lineItem: [{ position: 220 }]
+  ProfitCenter;
+
+  @UI.lineItem: [{ position: 230 }]
+  ControllingArea;
+
+  @UI.lineItem: [{ position: 240 }]
+  Batch;
+
+  @UI.lineItem: [{ position: 250 }]
+  @UI.selectionField: [{ position: 120 }]
+  @EndUserText.label: 'Product Group'
+  @Consumption.valueHelpDefinition: [
+  {
+  entity: {
+  name: 'I_ProductGroupText_2',
+  element: 'ProductGroupName'
+  }
+  }
+  ]
+  ProductGroupName;
+
+  @UI.lineItem: [{ position: 260 }]
+  Material;
+
+  @UI.lineItem: [{ position: 270 }]
+  BillingQuantityUnit;
+
+  @UI.lineItem: [{ position: 280 }]
+  InvoiceQty;
+
+  @UI.lineItem: [{ position: 290 }]
+  HsnCode;
+
+  @UI.lineItem: [{ position: 300 }]
+  PairQty;
+
+
+  @UI.lineItem: [{ position: 301 }]
+  @EndUserText.label: 'Rate/Case'
+  RatePCase;
+
+  @UI.lineItem: [{ position: 310 }]
+  @EndUserText.label: 'Pair Price'
+  PairPrice;
+
+  @UI.lineItem: [{ position: 320 }]
+  MRP;
+
+  @UI.lineItem: [{ position: 321 }]
+  @EndUserText.label: 'Due Date'
+  DueDate;
+
+  @UI.lineItem: [{ position: 330 }]
+  NetValue;
+
+  @UI.lineItem: [{ position: 340 }]
+  @UI.selectionField: [{ position: 100 }]
+  TranscCurrency;
+
+  @UI.lineItem: [{ position: 341 }]
+  @EndUserText.label: 'TaxCode'
+  TaxCode;
+
+  @UI.lineItem: [{ position: 350 }]
+  TaxAmount;
+
+  @UI.lineItem: [{ position: 360 }]
+  @EndUserText.label: 'BasePrice ZPRO'
+  BasePrice_ZPRO;
+
+  @UI.lineItem: [{ position: 370 }]
+  @EndUserText.label: 'Discount ZDI1'
+  Discount_ZDI1;
+
+  @UI.lineItem: [{ position: 380 }]
+  @EndUserText.label: 'Header Discount ZHID'
+  HeaderDiscount_ZHID;
+
+
+//  @UI.lineItem: [{ position: 381 }]
+//  @EndUserText.label: 'Discount %'
+//  ItemDisc_ZLID_Perc;
+
+  @UI.lineItem: [{ position: 390 }]
+  @EndUserText.label: 'Item Discount ZLID'
+  ItemDiscount_ZLID;
+
+  @UI.lineItem: [{ position: 400 }]
+  @EndUserText.label: 'CGST'
+  CGSTAmount;
+
+  @UI.lineItem: [{ position: 410 }]
+  @EndUserText.label: 'SGST'
+  SGSTAmount;
+
+  @UI.lineItem: [{ position: 420 }]
+  @EndUserText.label: 'IGST'
+  IGSTAmount;
+
+  @UI.lineItem: [{ position: 430 }]
+  @EndUserText.label: 'Process Code'
+  ProcessCode;
+
+}

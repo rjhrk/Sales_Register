@@ -1,0 +1,4 @@
+@EndUserText.label: 'Sales Regsiter Report SRV'
+define service ZSALES_REG_REPORT_SRV {
+  expose ZC_SALES_REG_ITEM;
+}
